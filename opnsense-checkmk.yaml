@@ -1,7 +1,5 @@
 - name: opnsense
   hosts: all
-  vars:
-    ansible_become: true
   roles:
     - role: ansible-opnsense-facts
       tags:
