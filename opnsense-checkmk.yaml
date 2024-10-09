@@ -1,5 +1,5 @@
 - name: opnsense
-  hosts: opnsense
+  hosts: all
   vars:
     ansible_become: true
   roles:
