@@ -1,0 +1,13 @@
+- name: opnsense
+  hosts: opnsense
+  vars:
+    ansible_become: true
+  roles:
+    - role: ansible-opnsense-facts
+      tags:
+        - opnsense
+        - facts
+    - role: ansible-opnsense-checkmk
+      tags:
+        - opnsense
+        - checkmk
