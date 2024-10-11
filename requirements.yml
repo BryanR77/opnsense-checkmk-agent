@@ -1,14 +1,4 @@
 ---
-roles:
-  - src: https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense-facts.git
-    scm: git
-    version: main
-    name: ansible-opnsense-facts
-  - src: https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense-checkmk.git
-    scm: git
-    version: main
-    name: ansible-opnsense-checkmk
-
 collections:
   - name: community.general
   - name: ansible.posix
