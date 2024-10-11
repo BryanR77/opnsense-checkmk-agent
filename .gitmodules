@@ -1,6 +1,0 @@
-[submodule "ansible-opnsense-facts"]
-	path = ansible-opnsense-facts
-	url = https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense-facts.git
-[submodule "ansible-opnsense-checkmk"]
-	path = ansible-opnsense-checkmk
-	url = https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense-checkmk.git
