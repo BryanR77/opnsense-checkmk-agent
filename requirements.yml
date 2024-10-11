@@ -1,5 +1,5 @@
 ---
-dependencies:
+roles:
   - src: https://github.com/Rosa-Luxemburgstiftung-Berlin/ansible-opnsense-facts.git
     scm: git
     version: main
