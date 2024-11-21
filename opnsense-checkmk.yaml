@@ -9,3 +9,10 @@
       tags:
         - opnsense
         - checkmk
+
+  tasks:
+    - name: VM freeipa fixups
+      community.general.pkgng:
+        name: "freeipmi"
+        state: absent
+      when: ansible__virtualization_role is defined
